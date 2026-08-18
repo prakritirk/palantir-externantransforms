@@ -1,0 +1,12 @@
+---
+mappings:
+- alias: "ri.foundry.main.dataset.c1070635-7e20-48db-9381-894aa4674ac5"
+  modes:
+  - "BUILD"
+  path: "/deprecated-field"
+  rid: "ri.foundry.main.dataset.c1070635-7e20-48db-9381-894aa4674ac5"
+- alias: "ri.magritte..source.e929f1f6-79d5-4228-9378-1d34baa75ca5"
+  modes:
+  - "READ"
+  path: "/deprecated-field"
+  rid: "ri.magritte..source.e929f1f6-79d5-4228-9378-1d34baa75ca5"
